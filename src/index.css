@@ -1,12 +1,25 @@
 :root {
-  --color-bg: #FAFAFA;
-  --color-text: #1a1a1a;
-  --color-text-light: #52525B;
-  --color-primary: #0F766E; /* Teal */
-  --color-primary-light: #14b8a6;
-  --color-primary-dark: #115e59;
-  --color-surface: #FFFFFF;
-  --color-border: #E4E4E7;
+  /* Brand Colors */
+  --color-primary: #E8321A; /* Primary Red */
+  --color-primary-dark: #C4280F; /* Red Dark */
+  --color-primary-light: #FF5A3D; /* Red Light */
+  --color-primary-pale: #FFF0EE; /* Red Pale */
+  
+  --color-secondary: #2DB84B; /* Primary Green */
+  --color-secondary-dark: #1F9438; /* Green Dark */
+  --color-secondary-light: #4DD966; /* Green Light */
+  --color-secondary-pale: #EDFBF1; /* Green Pale */
+
+  /* Neutral Colors */
+  --color-text-darker: #0D0D0D; /* Dark Black (H1, H2) */
+  --color-text: #1A1A2E; /* Text Dark (Body) */
+  --color-text-light: #4A4A68; /* Text Medium */
+  --color-text-lighter: #8888A8; /* Text Light */
+  
+  --color-border: #E2E2EE; /* Border Gray */
+  --color-bg-light: #F5F5FA; /* Light Gray */
+  --color-bg: #FAFAFA; /* Off White */
+  --color-surface: #FFFFFF; /* Pure White */
   
   --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);

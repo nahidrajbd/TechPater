@@ -1,0 +1,304 @@
+﻿TechPater should be presented as a growth-focused digital marketing agency that serves clients worldwide with SEO, PPC, social media marketing, and WordPress development services. The current website uses a direct sales tone focused on rankings, leads, visibility, and free consultation, so the remake should keep that strong business-first message but make the wording cleaner, more modern, and more professional.​​
+Site map
+I suggest this structure for the new website because it matches the current service offer and gives a better sales flow for agency clients.​
+* Home
+* About Us
+* Services
+* SEO
+* PPC
+* Social Media Marketing
+* WordPress Development
+* WordPress Theme Development
+* WordPress Plugin Development
+* Website Maintenance
+* Contact
+* Blog
+Full homepage content
+Hero section
+Badge:
+Your Worldwide Digital Growth Partner
+Main headline:
+Grow Your Business with SEO, PPC, Social Media, and WordPress Solutions
+Subheadline:
+TechPater helps businesses around the world improve online visibility, generate quality leads, and build strong digital foundations with expert marketing and WordPress development services.​​
+Primary CTA:
+Book a Free 20-Minute Consultation
+Secondary CTA:
+Get a Free SEO Audit
+Hero trust points
+* Serving clients worldwide
+* SEO, PPC, and social media experts
+* WordPress website, theme, and plugin development
+* Focused on growth, leads, and long-term results
+About preview
+Section title:
+About TechPater
+Content:
+TechPater is a digital marketing agency that helps businesses grow through smart strategy, better visibility, and conversion-focused digital solutions. The current website says the team has ranked over 100 websites on the first page of Google and designed more than 300 websites over the last 10 years.​
+We work with businesses that want more traffic, better leads, stronger branding, and a website that supports real business growth. From SEO and PPC to social media marketing and custom WordPress development, our goal is simple: help clients grow faster with the right digital systems in place.​​
+Services overview
+Section title:
+What We Do
+Intro:
+We provide complete digital marketing and WordPress services for businesses that want to grow locally, nationally, and globally.​​
+Service 1: SEO
+Improve your visibility on Google and other search engines with data-driven SEO strategies. We help your business rank for the keywords your customers are already searching for, so you can attract more traffic, leads, and sales. The current site strongly focuses on first-page Google visibility.​
+Service 2: PPC Advertising
+Launch high-performing pay-per-click campaigns that bring targeted traffic fast. We create, manage, and optimize ad campaigns to help you reach the right audience and get better return on ad spend. PPC is listed as one of TechPater’s core services on both the current site and GoodFirms.​​
+Service 3: Social Media Marketing
+Build a stronger brand presence across social platforms with strategy, content, audience engagement, and paid campaigns. The current site highlights Facebook and Instagram audience reach and positions social media management as a way to turn attention into customers.​
+Service 4: WordPress Website Development
+Get a professional WordPress website that is fast, responsive, mobile-friendly, and built to support your business goals. The current site describes the website as the first impression of a business and emphasizes speed, responsiveness, and conversion value.​
+Service 5: WordPress Theme Development
+Need a custom look for your brand? We develop WordPress themes that match your identity, improve user experience, and support performance across devices.
+Service 6: WordPress Plugin Development
+We build custom WordPress plugins to add the exact features your website needs, from simple functions to advanced business tools.
+Service 7: Website Maintenance
+Keep your site secure, updated, and performing at its best with ongoing maintenance and support. Website maintenance is already listed on the existing site.​
+Service 8: Content Creation
+Support your SEO and brand growth with quality website content and blog writing. The current site says TechPater offers content crafted for engagement and Google ranking.​
+Why choose us
+Section title:
+Why Businesses Choose TechPater
+* Growth-focused strategy instead of guesswork
+* Worldwide service with flexible project support
+* Strong experience in SEO and WordPress
+* Marketing and development under one team
+* Clear focus on leads, rankings, and ROI
+* Free consultation to discuss project goals
+These points are supported by the current positioning around rankings, website builds, consultation, and ROI-focused SEO on external profiles.​​
+Results section
+Section title:
+Built on Experience
+Stats:
+* 100+ websites ranked on Google’s first page​
+* 300+ websites designed over the last 10 years​
+* 10+ years of industry experience​
+* Serving small business and growth-focused brands​
+Process section
+Section title:
+How We Work
+Step 1: Discover
+We learn about your business, your goals, your audience, and your current digital challenges.
+Step 2: Plan
+We create a focused strategy based on the services you need, whether that is SEO, paid ads, social media, WordPress development, or a mix of services.
+Step 3: Build and Launch
+We design, develop, optimize, and launch your campaigns or website with performance in mind.
+Step 4: Improve
+We track progress, improve results, and help you scale over time.
+CTA section
+Section title:
+Do You Have a Project in Mind?
+Content:
+Let TechPater help you grow your business with a better website, stronger rankings, targeted advertising, and smarter digital marketing. The current site ends with a similar growth-focused call to action around attracting visitors and leads through a new optimized website.​
+CTA buttons:
+* Contact Us
+* Book Free Consultation
+About page content
+Hero
+Headline:
+A Digital Marketing Agency Focused on Real Business Growth
+Intro:
+TechPater is a digital marketing and WordPress agency helping businesses improve their online presence and turn digital traffic into real business results. Our services are available worldwide, and we work with brands that want practical growth through SEO, PPC, social media, and WordPress solutions.​​
+Main content
+At TechPater, we believe digital growth should be clear, measurable, and aligned with business goals. We combine marketing strategy, technical knowledge, and creative execution to help businesses build stronger visibility online.​​
+Our current brand message is built around being a growth partner. The existing website highlights long-term experience, first-page ranking success, and a large number of completed website projects. We bring that same mindset into every project, whether we are building a WordPress website, running PPC campaigns, improving SEO, or managing social media marketing.​​
+Mission
+Headline:
+Our Mission
+Content:
+Our mission is to help businesses grow with honest strategy, strong execution, and digital solutions that create lasting value. We aim to become a trusted partner for brands that want results, not just reports.
+Vision
+Headline:
+Our Vision
+Content:
+Our vision is to help businesses worldwide build stronger digital brands through search visibility, smart advertising, meaningful content, and scalable WordPress systems.
+Services page content
+Hero
+Headline:
+Digital Marketing and WordPress Services for Modern Business Growth
+Intro:
+TechPater offers complete digital marketing and WordPress development services for businesses that want to improve visibility, generate leads, and grow online. The current website lists SEO, PPC, social media management, content creation, website maintenance, and web design and development as key services.​
+SEO service page
+Headline:
+SEO Services That Help You Rank and Grow
+Intro:
+When customers search for services like yours, your business should be easy to find. TechPater helps improve your rankings on Google and other search engines so more potential customers can discover your business. The current site strongly focuses on helping clients appear on the first page of Google.​
+What we offer:
+* Keyword research
+* On-page SEO
+* Technical SEO
+* Local SEO
+* Content optimization
+* Link building support
+* SEO audits
+* Performance tracking
+Closing CTA:
+Want to improve your search visibility? Get a free SEO audit today.
+PPC service page
+Headline:
+PPC Campaigns That Bring Targeted Traffic Fast
+Intro:
+PPC advertising helps you reach the right audience at the right time. TechPater creates and manages paid campaigns designed to increase clicks, leads, and conversions while keeping your ad budget focused on real business goals. PPC is one of the company’s listed core services.​​
+What we offer:
+* Google Ads campaign setup
+* Search ads
+* Display ads
+* Remarketing campaigns
+* Landing page advice
+* Ad copy testing
+* Conversion tracking
+* Ongoing campaign optimization
+Closing CTA:
+Get more qualified traffic with PPC campaigns built for results.
+Social media marketing page
+Headline:
+Social Media Marketing That Builds Attention and Converts
+Intro:
+Your audience is active on social media every day. The current site says billions of users engage on Facebook and Instagram, and it positions social media management as a way to keep brands visible and turn audience attention into customers. TechPater helps businesses build social presence through strategy, content, optimization, and advertising.​
+What we offer:
+* Social media strategy
+* Content planning
+* Post creation
+* Page management
+* Paid social campaigns
+* Audience targeting
+* Performance reporting
+* Brand growth support
+Closing CTA:
+Let’s grow your brand on social media with a clear strategy.
+WordPress website development page
+Headline:
+WordPress Websites Built for Performance and Growth
+Intro:
+Your website is often the first impression of your business. The current site says it should be slick, mobile-friendly, fast, responsive, and work like a salesperson for your business. TechPater builds WordPress websites that look professional, load fast, and support your marketing goals.​
+What we offer:
+* Business website design
+* Responsive WordPress development
+* Landing pages
+* Speed optimization
+* Mobile-friendly layouts
+* SEO-friendly setup
+* Contact and lead forms
+* Website redesign services
+WordPress theme development page
+Headline:
+Custom WordPress Theme Development
+Intro:
+A custom theme gives your business a unique digital identity. TechPater develops WordPress themes tailored to your brand, user experience needs, and performance goals.
+What we offer:
+* Custom theme design
+* Theme development from scratch
+* Theme customization
+* Responsive design
+* Clean code structure
+* Lightweight and fast-loading layouts
+* SEO-friendly markup
+* Ongoing theme support
+WordPress plugin development page
+Headline:
+Custom WordPress Plugin Development
+Intro:
+When your website needs features beyond standard plugins, custom plugin development is the right solution. TechPater builds WordPress plugins to match your business workflow, website functions, and future scalability needs.
+What we offer:
+* Custom feature development
+* Plugin setup and integration
+* Business process automation features
+* Admin-side custom tools
+* Third-party API integration
+* Maintenance and updates
+* Performance-focused coding
+* Secure development practice
+Website maintenance page
+Headline:
+Website Maintenance That Keeps Your Site Running Smoothly
+Intro:
+A website needs regular updates, monitoring, and support to stay secure and perform well. Website maintenance is already included as a listed service on the current TechPater website. We help businesses keep their websites updated, stable, and ready for visitors.​
+What we offer:
+* Theme and plugin updates
+* Security checks
+* Backup monitoring
+* Bug fixes
+* Performance checks
+* Content updates
+* Uptime review
+* Technical support
+Content creation page
+Headline:
+Content Creation for Search and Brand Growth
+Intro:
+The current site says TechPater offers expert-written blog content designed for engagement and Google ranking. Strong content helps your business explain its value, build trust, and improve visibility in search results.​
+What we offer:
+* Blog writing
+* SEO content writing
+* Website copy
+* Service page writing
+* Content planning
+* Content refresh and optimization
+Home page sections for trust and sales
+Industries section
+Headline:
+Who We Work With
+Content:
+We work with small businesses, service providers, and growing brands that want better digital visibility and stronger lead generation. GoodFirms lists TechPater’s client focus as small business and its industry focus in advertising and marketing.​
+Global service section
+Headline:
+Serving Clients Worldwide
+Content:
+TechPater provides digital marketing and WordPress services for businesses across different markets and industries. The new site can confidently present the company as a worldwide service provider while keeping a strong focus on measurable growth and practical support.​​
+Consultation section
+Headline:
+Start with a Free Consultation
+Content:
+The current website promotes a free 20-minute consultation and a free SEO audit. This is a strong lead generation offer and should stay on the new website as a main call to action.​
+Contact page content
+Hero
+Headline:
+Let’s Talk About Your Project
+Intro:
+Whether you need SEO, PPC, social media marketing, a new WordPress website, or custom WordPress development, TechPater is ready to help. Book a free consultation and let’s discuss how to grow your business online.​
+Contact form heading
+Headline:
+Send Us a Message
+Form fields:
+* Full Name
+* Email Address
+* Company Name
+* Service Needed
+* Project Details
+* Website URL
+* Budget Range
+* Submit Button: Request Free Consultation
+Contact details block
+Headline:
+Why Contact TechPater
+* Free 20-minute consultation available​
+* Free SEO audit offer available​
+* Worldwide service support
+* Marketing and development services in one place​​
+Footer content
+Short brand text:
+TechPater is a digital marketing agency helping businesses grow through SEO, PPC, social media marketing, WordPress development, and custom WordPress solutions.​​
+Quick links:
+* Home
+* About
+* Services
+* SEO
+* PPC
+* Social Media Marketing
+* WordPress Development
+* Contact
+* Blog
+CTA text:
+Book your free consultation and start growing with TechPater.
+Strong headline options
+Here are some better headline ideas for the remake that still match the current brand position.​​
+* Your Growth Partner for Digital Marketing and WordPress
+* SEO, PPC, Social Media, and WordPress Services That Drive Results
+* Helping Businesses Worldwide Grow Online
+* Smart Marketing. Strong Websites. Real Business Growth.
+* Rank Better, Advertise Smarter, and Grow Faster
+Tone and copy advice
+The old site has useful points, but some text is repeated, some lines are weak, and some wording feels broken or too informal. For the remake, use short, direct, confident language with clear CTAs, simple service explanations, and stronger trust-building structure.​​
+Important note
+One part of the current homepage says “Yakub and our team specialise in ranking websites,” so if Yakub is still the correct founder or lead name, you can keep it on the About page. If the client wants a safer and more timeless website, you can remove the personal name and keep the company-focused wording instead.​

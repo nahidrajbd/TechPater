@@ -4,19 +4,19 @@ import { Link } from 'react-router-dom'
 export default function Home() {
   return (
     <>
-      <SEO 
-        title="Digital Marketing & WordPress Agency" 
-        description="TechPater helps businesses around the world improve online visibility, generate quality leads, and build strong digital foundations." 
+      <SEO
+        title="Digital Marketing & WordPress Agency"
+        description="TechPater helps businesses around the world improve online visibility, generate quality leads, and build strong digital foundations."
       />
-      
+
       {/* Hero Section */}
       <section className="section" style={{ padding: '8rem 0', backgroundColor: '#FAFAFA' }}>
         <div className="container text-center">
-          <span style={{ 
-            display: 'inline-block', 
-            padding: '0.5rem 1rem', 
-            backgroundColor: 'var(--color-primary-light)', 
-            color: 'white', 
+          <span style={{
+            display: 'inline-block',
+            padding: '0.5rem 1rem',
+            backgroundColor: 'var(--color-primary-light)',
+            color: 'white',
             borderRadius: '2rem',
             fontSize: '0.875rem',
             fontWeight: '600',
@@ -24,7 +24,7 @@ export default function Home() {
           }}>
             Your Worldwide Digital Growth Partner
           </span>
-          <h1 className="heading-xl">Grow Your Business with SEO, PPC, Social Media, and WordPress Solutions</h1>
+          <h1 className="heading-xl">Grow Your Business with SEO, Social Media, and WordPress Solutions</h1>
           <p className="subheading" style={{ marginTop: '1.5rem' }}>
             TechPater helps businesses around the world improve online visibility, generate quality leads, and build strong digital foundations with expert marketing and WordPress development services.
           </p>
@@ -54,10 +54,10 @@ export default function Home() {
             </p>
             <Link to="/about/" className="btn btn-primary" style={{ marginTop: '1rem' }}>Learn More About Us</Link>
           </div>
-          <div style={{ 
-            backgroundColor: '#F3F4F6', 
-            borderRadius: 'var(--radius-lg)', 
-            padding: '4rem', 
+          <div style={{
+            backgroundColor: '#F3F4F6',
+            borderRadius: 'var(--radius-lg)',
+            padding: '4rem',
             textAlign: 'center',
             display: 'grid',
             gridTemplateColumns: '1fr 1fr',
